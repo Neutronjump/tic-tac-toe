@@ -60,3 +60,27 @@ const gameboard = (() => {
 
     return {getGameboard, addToGameboard, resetGameboard, displayGameboard};
 })()
+
+function createPlayer(name, symbol) {
+    const playerName = name;
+    const playerSymbol = symbol;
+    let score = 0;
+
+    const getPlayerName = () => {
+        return playerName
+    }
+
+    const getPlayerSymbol = () => {
+        return playerSymbol
+    }
+
+    const addScore = () => {
+        score += 1
+    }
+
+    const getScore = () => {
+        return score
+    }
+
+    return {getPlayerName, getPlayerSymbol, addScore, getScore}
+}
